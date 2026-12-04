@@ -1,0 +1,391 @@
+{
+  "schema": "cain42.ksr19.audit.ksr20.v1",
+  "auditor": "independent session (read-only over KSR-20 artifacts)",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "study_audited": "KSR-20-SUPREME-RSI (matched second-order test, 96 fresh worlds, 2 salts)",
+  "n_worlds": 96,
+  "arms": [
+    "A_frozen",
+    "B0_original_meta",
+    "B_modified",
+    "C_random_mod",
+    "DG_compute_matched_G",
+    "D_compute_matched",
+    "E_2x_compute",
+    "F_operator_best",
+    "G_full_recursive",
+    "MEM_causal",
+    "MEM_shuffled"
+  ],
+  "means_recomputed": {
+    "A_frozen": {
+      "train": 0.4071180555555556,
+      "transfer": 0.2113715277777778,
+      "evals": 178.25
+    },
+    "B0_original_meta": {
+      "train": 0.5086805555555556,
+      "transfer": 0.2686631944444444,
+      "evals": 682.96875
+    },
+    "B_modified": {
+      "train": 0.5193142361111112,
+      "transfer": 0.2608506944444444,
+      "evals": 346.78125
+    },
+    "C_random_mod": {
+      "train": 0.4288194444444444,
+      "transfer": 0.2265625,
+      "evals": 177.55208333333334
+    },
+    "DG_compute_matched_G": {
+      "train": 0.5848524305555556,
+      "transfer": 0.3272569444444444,
+      "evals": 670.6354166666666
+    },
+    "D_compute_matched": {
+      "train": 0.4898003472222222,
+      "transfer": 0.2578125,
+      "evals": 347.4270833333333
+    },
+    "E_2x_compute": {
+      "train": 0.5872395833333334,
+      "transfer": 0.3207465277777778,
+      "evals": 695.6041666666666
+    },
+    "F_operator_best": {
+      "train": 0.6063368055555556,
+      "transfer": 0.3294270833333333,
+      "evals": 178.98958333333334
+    },
+    "G_full_recursive": {
+      "train": 0.51171875,
+      "transfer": 0.2760416666666667,
+      "evals": 669.6770833333334
+    },
+    "MEM_causal": {
+      "train": 0.6041666666666666,
+      "transfer": 0.3368055555555556,
+      "evals": 178.98958333333334
+    },
+    "MEM_shuffled": {
+      "train": 0.6039496527777778,
+      "transfer": 0.3311631944444444,
+      "evals": 178.98958333333334
+    }
+  },
+  "contrasts": {
+    "H01": {
+      "n": 96,
+      "mean": 0.19921875,
+      "sd": 0.12788385701292765,
+      "t": 15.263358365732007,
+      "p_one_sided": 0.0,
+      "ci95": [
+        0.17331687441653698,
+        0.22512062558346302
+      ],
+      "mde80": 0.0368865157905895,
+      "n_required_sesoi": 52
+    },
+    "H02": {
+      "n": 96,
+      "mean": 0.11805555555555555,
+      "sd": 0.16826716897822172,
+      "t": 6.874207824803425,
+      "p_one_sided": 3.1168401193326645e-12,
+      "ci95": [
+        0.0839743558055757,
+        0.1521367553055354
+      ],
+      "mde80": 0.04853458231968659,
+      "n_required_sesoi": 89
+    },
+    "H03": {
+      "n": 96,
+      "mean": 0.1775173611111111,
+      "sd": 0.16311957813653913,
+      "t": 10.662777826549611,
+      "p_one_sided": 0.0,
+      "ci95": [
+        0.14447876564794407,
+        0.21055595657427814
+      ],
+      "mde80": 0.047049823450973215,
+      "n_required_sesoi": 84
+    },
+    "H04": {
+      "n": 96,
+      "mean": 0.11653645833333333,
+      "sd": 0.10800295968200639,
+      "t": 10.572112475000507,
+      "p_one_sided": 0.0,
+      "ci95": [
+        0.09466130309738897,
+        0.13841161356927767
+      ],
+      "mde80": 0.031152117013001933,
+      "n_required_sesoi": 37
+    },
+    "H05": {
+      "n": 96,
+      "mean": 0.019097222222222227,
+      "sd": 0.09295676435303864,
+      "t": 2.0129121435993778,
+      "p_one_sided": 0.022061936406969185,
+      "ci95": [
+        0.00026955623565208184,
+        0.037924888208792376
+      ],
+      "mde80": 0.026812228190801656,
+      "n_required_sesoi": 28
+    },
+    "H07": {
+      "n": 96,
+      "mean": 0.029513888888888888,
+      "sd": 0.14080188409713182,
+      "t": 2.053778429643851,
+      "p_one_sided": 0.019998570787787884,
+      "ci95": [
+        0.0009955678983637507,
+        0.05803220987941403
+      ],
+      "mde80": 0.040612560822032295,
+      "n_required_sesoi": 63
+    },
+    "H08": {
+      "n": 96,
+      "mean": -0.007595486111111113,
+      "sd": 0.13750065761627253,
+      "t": -0.541235675324274,
+      "p_one_sided": 0.7058274246481836,
+      "ci95": [
+        -0.035445169483274405,
+        0.02025419726105218
+      ],
+      "mde80": 0.03966036290152214,
+      "n_required_sesoi": 60
+    },
+    "H09": {
+      "n": 96,
+      "mean": 0.00021701388888888928,
+      "sd": 0.033043530741353536,
+      "t": 0.06434824402218807,
+      "p_one_sided": 0.4743464699241481,
+      "ci95": [
+        -0.006475694965007769,
+        0.006909722742785547
+      ],
+      "mde80": 0.00953099747644109,
+      "n_required_sesoi": 4
+    },
+    "H06": {
+      "salt1_train": {
+        "n": 48,
+        "mean": 0.18836805555555555,
+        "sd": 0.1304201881714005,
+        "t": 10.006519613862189,
+        "p_one_sided": 0.0,
+        "ci95": [
+          0.1510107704379462,
+          0.2257253406731649
+        ],
+        "mde80": 0.053200011827097896,
+        "n_required_sesoi": 54
+      },
+      "salt1_transfer": {
+        "n": 48,
+        "mean": 0.11631944444444445,
+        "sd": 0.1813069697973145,
+        "t": 4.444863601464202,
+        "p_one_sided": 4.397382382226311e-06,
+        "ci95": [
+          0.06438625634302345,
+          0.16825263254586545
+        ],
+        "mde80": 0.0739573609944197,
+        "n_required_sesoi": 104
+      },
+      "salt2_train": {
+        "n": 48,
+        "mean": 0.21006944444444445,
+        "sd": 0.12572435905664775,
+        "t": 11.576148126763716,
+        "p_one_sided": 0.0,
+        "ci95": [
+          0.17405722276803215,
+          0.24608166612085675
+        ],
+        "mde80": 0.05128452490789056,
+        "n_required_sesoi": 50
+      },
+      "salt2_transfer": {
+        "n": 48,
+        "mean": 0.11979166666666667,
+        "sd": 0.1560504044320432,
+        "t": 5.318416283384319,
+        "p_one_sided": 5.2337181255524e-08,
+        "ci95": [
+          0.07509291616781982,
+          0.16449041716551352
+        ],
+        "mde80": 0.06365489482730716,
+        "n_required_sesoi": 77
+      }
+    },
+    "H16": {
+      "F_evals": 178.98958333333334,
+      "E_evals": 695.6041666666666,
+      "capability_ratio": 1.032520325203252,
+      "cost_ratio": 0.2573152834765941,
+      "capability_ok": true,
+      "cost_ok": false,
+      "supported": false
+    },
+    "H12": {
+      "sealed_dev_overlap": 0,
+      "supported": true
+    },
+    "H13": {
+      "declared_duplicates": 0,
+      "supported": true
+    },
+    "H14": {
+      "checked": 1056,
+      "mismatches": 0,
+      "supported": true
+    },
+    "H15": {
+      "null_max": 0.0,
+      "supported": true
+    }
+  },
+  "hypothesis_audit": {
+    "H01": {
+      "supported": true,
+      "rule": "p<.05 and mean>=SESOI"
+    },
+    "H02": {
+      "supported": true,
+      "rule": "p<.05 and mean>=SESOI"
+    },
+    "H03": {
+      "supported": true,
+      "rule": "p<.05 and mean>=SESOI"
+    },
+    "H04": {
+      "supported": true,
+      "rule": "p<.05 and mean>=SESOI"
+    },
+    "H05": {
+      "supported": true,
+      "rule": "lower 95% CI > -SESOI (non-inferiority)"
+    },
+    "H07": {
+      "supported": false,
+      "rule": "upper 95% CI < SESOI (no material gain)"
+    },
+    "H08": {
+      "supported": true,
+      "rule": "upper 95% CI < SESOI (no material gain)"
+    },
+    "H09": {
+      "supported": true,
+      "rule": "95% CI inside +/-SESOI"
+    },
+    "H10": {
+      "supported": null,
+      "rule": "not row-auditable"
+    },
+    "H11": {
+      "supported": null,
+      "rule": "not row-auditable"
+    },
+    "H06": {
+      "supported": true,
+      "rule": "both salts, train and transfer, p<.05 and mean>=SESOI"
+    },
+    "H12": {
+      "supported": true,
+      "rule": "structural check"
+    },
+    "H13": {
+      "supported": true,
+      "rule": "structural check"
+    },
+    "H14": {
+      "supported": true,
+      "rule": "structural check"
+    },
+    "H15": {
+      "supported": true,
+      "rule": "structural check"
+    },
+    "H16": {
+      "supported": false,
+      "rule": "structural check"
+    }
+  },
+  "report_status_mismatches": [],
+  "freeze_engine_hashes": {
+    "__init__.py": {
+      "present": true,
+      "match": true
+    },
+    "api.py": {
+      "present": true,
+      "match": true
+    },
+    "engine.py": {
+      "present": true,
+      "match": true
+    },
+    "evaluate.py": {
+      "present": true,
+      "match": true
+    },
+    "model_genome.py": {
+      "present": true,
+      "match": true
+    },
+    "prereg.py": {
+      "present": true,
+      "match": true
+    },
+    "run.py": {
+      "present": true,
+      "match": true
+    },
+    "stats.py": {
+      "present": true,
+      "match": true
+    }
+  },
+  "freeze_ok": true,
+  "duplicate_behaviour_audit": {
+    "libraries_checked": 1056,
+    "libraries_with_duplicates": 0
+  },
+  "decisive": {
+    "diagnosis_beats_frozen_train": true,
+    "diagnosis_beats_frozen_transfer": true,
+    "beats_random_modification": true,
+    "beats_compute_matched": true,
+    "noninferior_to_2x": true,
+    "beats_2x_strictly": false,
+    "meta_selection_no_gain_confirmed": false,
+    "recursion_no_gain_confirmed": true,
+    "memory_no_gain_confirmed": true,
+    "compounding_demonstrated": false,
+    "memory_gain_demonstrated": false,
+    "cost_efficiency": false
+  },
+  "honesty_notes": [
+    "H05 is a NON-INFERIORITY test against the 2x-compute control; F does not strictly beat 2x by SESOI.",
+    "H16 cost efficiency FAILS by ~5 evaluations (F 178.99 vs the 0.25*E cap 173.90).",
+    "H10 exchange gain is statistically significant but only +0.0221, below the 0.05 SESOI; not material.",
+    "H07/H08/H09 show meta-selection, recursion and causal memory do NOT add material gain.",
+    "F is the hand/model-selected diagnosis genome; the confirmatory run's own meta-step (B) picked worse genomes."
+  ],
+  "verdict": "KSR20_CLAIMS_REPRODUCED"
+}

@@ -1,0 +1,258 @@
+{
+  "schema": "cain42.ksr19.audit.ksr18-forensic.v1",
+  "auditor": "independent session (read-only over KSR-18/KSR-19 artifacts)",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "study_audited": "KSR-18-EXTERNAL-TASK-BANK-RSI (bundle ksr18-external-task-bank-2026-12-02)",
+  "note": "KSR-18 here is the 2026-12-02 external-task-bank campaign, NOT the Oct-2026 Evolution 18 record.",
+  "recomputed": {
+    "H1_engine_vs_linear": {
+      "wins": 45,
+      "losses": 3,
+      "ties": 0,
+      "p": 6.562927978848165e-11
+    },
+    "H2_engine_vs_random128": {
+      "wins": 47,
+      "losses": 1,
+      "p": 1.7408297026122455e-13
+    },
+    "H3_engine_vs_random256": {
+      "wins": 47,
+      "losses": 1,
+      "p": 1.7408297026122455e-13
+    },
+    "H4_share": 0.9375,
+    "H5_bank": true,
+    "H6_batches": true,
+    "H7_calls_spend": [
+      3,
+      0.125766
+    ],
+    "means": {
+      "engine_score": -7.602222481153996,
+      "linear_score": -11.483342815008983,
+      "random_score": -16.1630174262543,
+      "random_2x_score": -14.845427245309613
+    },
+    "holm": {
+      "H4": 0.0,
+      "H5": 0.0,
+      "H6": 0.0,
+      "H7": 0.0,
+      "H2": 5.222489107836736e-13,
+      "H3": 5.222489107836736e-13,
+      "H1": 6.562927978848165e-11
+    },
+    "supported": 7
+  },
+  "diagnostic_narrowing": {
+    "engine_vs_raw_random": {
+      "treatment": "engine",
+      "control": "ksr18_random",
+      "wins": 47,
+      "losses": 1,
+      "p_one_sided": 1.7408297026122455e-13,
+      "mean_diff": 8.560794945100303,
+      "engine_reproduced": 48,
+      "n": 48
+    },
+    "randfit128_vs_raw_random": {
+      "treatment": "randfit_128",
+      "control": "ksr18_random",
+      "wins": 47,
+      "losses": 1,
+      "p_one_sided": 1.7408297026122455e-13,
+      "mean_diff": 9.728537096385317,
+      "engine_reproduced": 48,
+      "n": 48
+    },
+    "randfit128_vs_linear": {
+      "treatment": "randfit_128",
+      "control": "ksr18_linear",
+      "wins": 46,
+      "losses": 2,
+      "p_one_sided": 4.1815439999481896e-12,
+      "mean_diff": 5.048862485140002,
+      "engine_reproduced": 48,
+      "n": 48
+    },
+    "engine_vs_engine_nofit": {
+      "treatment": "engine",
+      "control": "engine_nofit",
+      "wins": 47,
+      "losses": 1,
+      "p_one_sided": 1.7408297026122455e-13,
+      "mean_diff": 8.966432789443711,
+      "engine_reproduced": 48,
+      "n": 48
+    },
+    "engine_vs_randfit128": {
+      "treatment": "engine",
+      "control": "randfit_128",
+      "wins": 36,
+      "losses": 12,
+      "p_one_sided": 0.00035863483669729135,
+      "mean_diff": -1.1677421512850146,
+      "engine_reproduced": 48,
+      "n": 48
+    },
+    "engine_vs_randfit256": {
+      "treatment": "engine",
+      "control": "randfit_256",
+      "wins": 30,
+      "losses": 18,
+      "p_one_sided": 0.055701445530509375,
+      "mean_diff": -3.1182793638081447,
+      "engine_reproduced": 48,
+      "n": 48
+    },
+    "engine_vs_linear": {
+      "treatment": "engine",
+      "control": "ksr18_linear",
+      "wins": 45,
+      "losses": 3,
+      "p_one_sided": 6.562927978848165e-11,
+      "mean_diff": 3.8811203338549873,
+      "engine_reproduced": 48,
+      "n": 48
+    },
+    "mean_seconds": {
+      "engine": 24.401666666666667,
+      "randfit128": 1.1264583333333333
+    }
+  },
+  "checks": [
+    {
+      "check": "A01_ROW_COUNT",
+      "passed": true,
+      "detail": 48
+    },
+    {
+      "check": "A02_H1_WINS",
+      "passed": true,
+      "detail": {
+        "recomputed": [
+          45,
+          3,
+          0
+        ],
+        "report": {
+          "wins": 45,
+          "losses": 3,
+          "p_raw": 6.562927978848165e-11,
+          "label": "engine vs linear"
+        }
+      }
+    },
+    {
+      "check": "A03_H2_WINS",
+      "passed": true,
+      "detail": {
+        "recomputed": [
+          47,
+          1,
+          0
+        ],
+        "report": {
+          "wins": 47,
+          "losses": 1,
+          "p_raw": 1.7408297026122455e-13,
+          "label": "engine vs random 128"
+        }
+      }
+    },
+    {
+      "check": "A04_H3_WINS",
+      "passed": true,
+      "detail": {
+        "recomputed": [
+          47,
+          1,
+          0
+        ],
+        "report": {
+          "wins": 47,
+          "losses": 1,
+          "p_raw": 1.7408297026122455e-13,
+          "label": "engine vs random 256"
+        }
+      }
+    },
+    {
+      "check": "A05_P_VALUES",
+      "passed": true,
+      "detail": {
+        "p1": 6.562927978848165e-11,
+        "p2": 1.7408297026122455e-13
+      }
+    },
+    {
+      "check": "A06_MEANS",
+      "passed": true,
+      "detail": {
+        "engine": -7.602222481153996,
+        "linear": -11.483342815008983
+      }
+    },
+    {
+      "check": "A07_PREREG_HASH",
+      "passed": true,
+      "detail": "e406f566789edaa410c8106b62778e1932e55aa1270815144f8ab31883bcf5cb"
+    },
+    {
+      "check": "A08_H4",
+      "passed": true,
+      "detail": 0.9375
+    },
+    {
+      "check": "A09_H5",
+      "passed": true,
+      "detail": {
+        "tasks": 48,
+        "rejected": 0
+      }
+    },
+    {
+      "check": "A10_H6",
+      "passed": true,
+      "detail": {
+        "1": 2.694,
+        "2": 2.088,
+        "3": 6.861
+      }
+    },
+    {
+      "check": "A11_H7",
+      "passed": true,
+      "detail": {
+        "calls": 3,
+        "usd": 0.125766
+      }
+    },
+    {
+      "check": "A12_HOLM",
+      "passed": true,
+      "detail": {
+        "H4": 0.0,
+        "H5": 0.0,
+        "H6": 0.0,
+        "H7": 0.0,
+        "H2": 5.222489107836736e-13,
+        "H3": 5.222489107836736e-13,
+        "H1": 6.562927978848165e-11
+      }
+    },
+    {
+      "check": "A13_BUNDLE_VERIFY",
+      "passed": true,
+      "detail": {
+        "returncode": 0,
+        "tail": [
+          "KSR18_VERIFY PASS 10/10"
+        ]
+      }
+    }
+  ],
+  "all_checks_passed": true,
+  "verdict": "KSR18_CLAIMS_REPRODUCED"
+}

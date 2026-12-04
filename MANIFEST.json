@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "ksr19_audit",
+ "files": {
+  "KSR19_PUBLICATION_MANIFEST.json": "74c6ba68e3ea2a4cbc11ec1d1bdd6a71061f1bad5aca0fd006ab1beff4bf104b",
+  "KSR19_AUDIT_KSR20.json": "872d0a520666f85de694fcc1b3dd5c55fcd29ef71e1d27161239b85c738960ea",
+  "KSR19_AUDIT_KSR19.json": "cc0c361165cc08d282bf6fddc1c1531c387a1e7101fdac1e8cbbfe4e409fb049",
+  "KSR19_AUDIT_KSR18_FORENSIC.json": "1b42f9abe3edfc2caa20464f1b99be2c3fb635a715c808d6464d722bc1389839"
+ },
+ "count": 4
+}
